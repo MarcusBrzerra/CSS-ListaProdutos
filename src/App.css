@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+    body {
+      background-color: #0a0a18; /* Fundo roxo/preto bem escuro, como o céu do planeta */
+      font-family: 'Orbitron', sans-serif; /* Fonte futurista/digital */
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .product-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      max-width: 1000px;
+    }
+
+    .product {
+      background-color: #1c1c2b; /* Fundo do card mais claro que o body */
+      border: 2px solid #5a2d82; /* Borda roxa escura */
+      border-radius: 8px;
+      padding: 20px;
+      width: 220px;
+      text-align: center;
+      color: #e0e0e0; /* Texto branco/cinza claro */
+      /* Sombra ciano para simular o brilho neon de Uzi */
+      box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff33;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* Efeito de hover inspirado no visor amarelo de N */
+    .product:hover {
+      transform: translateY(-5px) scale(1.03);
+      box-shadow: 0 0 15px #ffff00, 0 0 30px #ffff0055; /* Brilho amarelo */
+      border-color: #ffff00;
+    }
+
+    .product img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 4px;
+      margin-bottom: 15px;
+      border: 1px solid #333;
+    }
+
+    .product h3 {
+      margin: 10px 0;
+      font-size: 1.2em;
+      flex-grow: 1;
+      color: #ffffff;
+      text-shadow: 0 0 5px #00ffff; /* Leve brilho no texto do título */
+    }
+
+    .product p {
+      margin: 0;
+      font-size: 1.15em;
+      font-weight: bold;
+      color: #ffff00; /* Preço em amarelo, como os olhos de N */
+      text-shadow: 0 0 8px #ffff00aa;
+    }
